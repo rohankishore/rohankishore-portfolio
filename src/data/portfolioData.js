@@ -154,6 +154,41 @@ export const experiences = [
   },
 ]
 
+export const recognition = [
+  {
+    title: 'Technical Coordinator',
+    org: 'IET On Campus CET',
+    note: 'Student-led technical programs, tooling, and delivery.',
+  },
+  {
+    title: 'Open Source',
+    org: 'GitHub · @rohankishore',
+    note: 'Desktop tools, editors, and utilities shipped in public.',
+    href: 'https://github.com/rohankishore',
+  },
+  {
+    title: 'Freelance',
+    org: 'Fiverr · rohancodespy',
+    note: 'Product-minded Python and UI work for clients.',
+    href: 'https://www.fiverr.com/rohancodespy/',
+  },
+  {
+    title: 'HackerRank',
+    org: 'rohankishore7461',
+    note: 'Practice track for algorithms and problem solving.',
+    href: 'https://www.hackerrank.com/profile/rohankishore7461',
+  },
+]
+
+export const navItems = [
+  { id: 'overview', label: 'Overview', to: '/' },
+  { id: 'projects', label: 'Projects', to: '/#projects' },
+  { id: 'writing', label: 'Writing', to: '/#writing' },
+  { id: 'experience', label: 'Experience', to: '/#experience' },
+  { id: 'stack', label: 'Stack', to: '/#stack' },
+  { id: 'recognition', label: 'Recognition', to: '/#recognition' },
+]
+
 export const contactItems = [
   {
     label: 'GitHub',

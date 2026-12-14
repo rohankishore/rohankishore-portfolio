@@ -73,6 +73,10 @@ export function getLatestPosts(count = 2) {
   return getSortedPosts().slice(0, count)
 }
 
+export function getPostBySlug(slug) {
+  return blogPosts.find((post) => post.slug === slug) ?? null
+}
+
 export function formatPostDate(isoDate) {
   const parsed = new Date(`${isoDate}T00:00:00`)
   return parsed.toLocaleDateString('en-US', {
