@@ -10,15 +10,12 @@ export default function Layout({ children }) {
   const location = useLocation()
   const navigate = useNavigate()
   const onBlog = location.pathname.startsWith('/blog')
-  const [active, setActive] = useState(onBlog ? 'writing' : 'overview')
+  const [active, setActive] = useState('overview')
   const [menuOpen, setMenuOpen] = useState(false)
+  const current = onBlog ? 'writing' : active
 
   useEffect(() => {
-    setMenuOpen(false)
-    if (onBlog) {
-      setActive('writing')
-      return undefined
-    }
+    if (onBlog) return undefined
 
     const seen = new Map()
     const observer = new IntersectionObserver(
@@ -59,16 +56,12 @@ export default function Layout({ children }) {
       <DitherOverlay />
 
       <aside className={`sidebar ${menuOpen ? 'is-open' : ''}`}>
-        <NavLink className="brand" to="/" onClick={() => setMenuOpen(false)}>
-          {profile.brand}
-        </NavLink>
-
         <nav aria-label="Page sections">
           {navItems.map((item) => (
             <a
               key={item.id}
               href={`#${item.id}`}
-              className={active === item.id ? 'is-active' : ''}
+              className={current === item.id ? 'is-active' : ''}
               onClick={(event) => goToSection(event, item.id)}
             >
               {item.label}
@@ -78,27 +71,29 @@ export default function Layout({ children }) {
       </aside>
 
       <header className="topbar">
-        <button
-          className="menu-toggle"
-          type="button"
-          aria-label="Toggle navigation"
-          onClick={() => setMenuOpen((value) => !value)}
-        >
-          <span />
-          <span />
-        </button>
+        <div className="topbar__inner">
+          <button
+            className="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            onClick={() => setMenuOpen((value) => !value)}
+          >
+            <span />
+            <span />
+          </button>
 
-        <NavLink className="brand brand--mobile" to="/">
-          {profile.brand}
-        </NavLink>
+          <NavLink className="brand" to="/" onClick={() => setMenuOpen(false)}>
+            {profile.brand}
+          </NavLink>
 
-        <div className="topbar__actions">
-          <a href={profile.githubUrl} target="_blank" rel="noreferrer" aria-label="GitHub">
-            GH
-          </a>
-          <a href={profile.linkedinUrl} target="_blank" rel="noreferrer" aria-label="LinkedIn">
-            in
-          </a>
+          <div className="topbar__actions">
+            <a href={profile.githubUrl} target="_blank" rel="noreferrer" aria-label="GitHub">
+              GH
+            </a>
+            <a href={profile.linkedinUrl} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              in
+            </a>
+          </div>
         </div>
       </header>
 
