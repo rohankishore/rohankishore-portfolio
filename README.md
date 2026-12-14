@@ -1,16 +1,9 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This web page is built using React + Vite. I went for a blue abstract brutalist look first (and kept it like that for a few months actually), but now i decided to change it to something minimal and monochrome (yes im becoming more of a monochrome addict these days). I took inspiration from vercel's v0 design styles as it reciprocated with my concept of an actually beautiful and coherant mono design. 
 
-Currently, two official plugins are available:
+# Blog
+There's a blog / writing section in the page, where i do write occasionally. I started blogging only recently so it'll most probably be utter as$, so forgive me for that (you can find my social handles from my profile if you're that mad and want to shame me personally). I'll be switching to markdown for the blog since maintaining a raw html file for blog is an hectic task which I cant fathom to do it everyday.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Contributing
+Well, I don't think you guys know about me than i do myself. But you are of course free to contribute towards the design, animations, etc. 
