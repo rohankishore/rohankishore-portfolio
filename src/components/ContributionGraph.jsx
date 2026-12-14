@@ -31,6 +31,7 @@ function buildWeeks(days) {
       week.push({
         date: key,
         count,
+        level: days.get(`${key}:level`) ?? 0,
         inRange: cursor >= start && cursor <= today,
       })
       cursor.setDate(cursor.getDate() + 1)
@@ -41,14 +42,9 @@ function buildWeeks(days) {
   return weeks
 }
 
-function levelFromCount(count, max) {
+function clampLevel(level, count) {
   if (count <= 0) return 0
-  if (max <= 1) return 3
-  const ratio = count / max
-  if (ratio > 0.72) return 4
-  if (ratio > 0.45) return 3
-  if (ratio > 0.22) return 2
-  return 1
+  return Math.max(1, Math.min(4, Number(level) || 1))
 }
 
 export default function ContributionGraph() {
@@ -70,6 +66,7 @@ export default function ContributionGraph() {
         let sum = 0
         for (const entry of payload.contributions ?? []) {
           map.set(entry.date, entry.count)
+          map.set(`${entry.date}:level`, entry.level ?? 0)
           const age = (Date.now() - new Date(`${entry.date}T00:00:00`).getTime()) / 86400000
           if (age >= 0 && age <= 365) sum += entry.count
         }
@@ -90,12 +87,6 @@ export default function ContributionGraph() {
   }, [])
 
   const weeks = useMemo(() => buildWeeks(days), [days])
-  const max = useMemo(() => {
-    let peak = 0
-    for (const count of days.values()) peak = Math.max(peak, count)
-    return peak
-  }, [days])
-
   const monthMarks = useMemo(() => {
     const marks = []
     let lastMonth = -1
@@ -133,7 +124,7 @@ export default function ContributionGraph() {
             {week.map((day) => (
               <span
                 key={day.date}
-                className={`contrib__cell contrib__cell--${levelFromCount(day.count, max)}`}
+                className={`contrib__cell contrib__cell--${clampLevel(day.level, day.count)}`}
                 title={`${day.date}: ${day.count} contributions`}
               />
             ))}
