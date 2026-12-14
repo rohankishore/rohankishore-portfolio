@@ -2,7 +2,7 @@ export const profile = {
   brand: 'rohankishore',
   name: 'Rohan Kishore',
   tagline: 'Building Python desktop apps, engineering tools, and sharp web UI.',
-  role: 'ECE Student at CET · Developer',
+  role: 'EL Student at CET · Developer',
   location: 'Trivandrum, Kerala',
   emailHandle: 'rohankishore7461',
   githubUrl: 'https://github.com/rohankishore',
