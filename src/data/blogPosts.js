@@ -6,11 +6,11 @@ export const blogPosts = [
     readTime: '4 min read',
     tags: ['Test', 'Python', 'PyQt6'],
     excerpt:
-      'Notes from building Aura Text and Schemix — why desktop utilities still matter, structuring QScintilla editors, and keeping Python UIs snappy.',
+      'Starting out my AI learning journey',
     content: [
       {
         type: 'paragraph',
-        text: 'This is a test blog post wired into the dynamic Writing section. Any new entry added to src/data/blogPosts.js with a newer date automatically bubbles to the top two slots on the home page.',
+        text: 'Well, i have been eyeing out on learning AI basics for a long time now but was always procrastinating. Between the s3 endsems, i got a divine dream from the creator himself urging me to learn AI from the basics so that i wont be replaced by a mere clanker, or even worse, work for one. ',
       },
       {
         type: 'heading',

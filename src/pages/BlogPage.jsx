@@ -10,9 +10,8 @@ export default function BlogPage() {
         <p className="kicker">Writing</p>
         <h1>Blog</h1>
         <p>
-          Notes on desktop tooling, product design, and shipping software.
-          New posts added to the archive automatically surface as the latest two
-          on the home page.
+          I occasionally write here about tech, my personal life and my learning journey. 
+          I just started to blog so this page will most probably be ass, so forgive me for that.
         </p>
       </header>
 
