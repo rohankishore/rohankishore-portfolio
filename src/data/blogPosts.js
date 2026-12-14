@@ -3,8 +3,8 @@ export const blogPosts = [
     slug: 'building-desktop-tools-with-pyqt6',
     title: 'Test Post 01: Building Native-Feeling Desktop Tools with PyQt6',
     date: '2026-12-10',
-    readTime: '4 min read',
-    tags: ['Test', 'Python', 'PyQt6'],
+    readTime: '6 min read',
+    tags: ['AI', 'Learning', 'ML'],
     excerpt:
       'Starting out my AI learning journey',
     content: [
