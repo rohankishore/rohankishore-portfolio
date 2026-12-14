@@ -111,20 +111,23 @@ export default function ContributionGraph() {
     return marks
   }, [weeks])
 
+  const gridStyle = { gridTemplateColumns: `repeat(${Math.max(weeks.length, 1)}, minmax(0, 1fr))` }
+
   return (
     <section className="contrib" aria-label="GitHub contributions">
-      <div className="contrib__months" aria-hidden="true">
-        {monthMarks.map((mark) => (
-          <span
-            key={`${mark.label}-${mark.index}`}
-            style={{ gridColumn: mark.index + 1 }}
-          >
-            {mark.label}
-          </span>
-        ))}
+      <div className="contrib__months" aria-hidden="true" style={gridStyle}>
+        {weeks.map((week, index) => {
+          const mark = monthMarks.find((item) => item.index === index)
+          return <span key={week[0]?.date ?? index}>{mark?.label ?? ''}</span>
+        })}
       </div>
 
-      <div className="contrib__grid" role="img" aria-label="Contribution heatmap for the last 12 months">
+      <div
+        className="contrib__grid"
+        role="img"
+        aria-label="Contribution heatmap for the last 12 months"
+        style={gridStyle}
+      >
         {weeks.map((week, weekIndex) => (
           <div className="contrib__week" key={weekIndex}>
             {week.map((day) => (
