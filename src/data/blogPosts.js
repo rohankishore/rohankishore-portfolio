@@ -14,11 +14,11 @@ export const blogPosts = [
       },
       {
         type: 'heading',
-        text: 'Why Desktop Tooling Still Wins',
+        text: 'Definition of "Basics"',
       },
       {
         type: 'paragraph',
-        text: 'Browser tabs are great until you need low-latency file access, keyboard-first workflows, or offline reliability. Building Aura Text and Schemix in PyQt6 showed me how much polish you can achieve when you treat layout spacing, font rendering, and state management with the same care as modern web apps.',
+        text: 'I was fortunate enough to already have a pretty good hold of basic math required for AI, such as linear algebra , regressions, SVD, etc. So I jumped straight into the basic applications like price preditor models, fake line curves etc. Nevertheless, I had a course in S3 for the basics of AI and DS (which kind of helped me)(its hard to give KTU credits for their bullshittery)',
       },
       {
         type: 'code',
