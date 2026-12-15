@@ -1,5 +1,5 @@
-import design01 from '../assets/designs/design-01.svg'
-import design02 from '../assets/designs/design-02.svg'
+import design01 from '../assets/designs/des1.png'
+import design02 from '../assets/designs/des2.png'
 
 export const profile = {
   brand: 'rohankishore',
