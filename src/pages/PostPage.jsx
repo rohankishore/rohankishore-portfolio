@@ -1,6 +1,40 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { formatPostDate, getPostBySlug } from '../data/blogPosts'
 
+const INLINE_TOKEN_RE =
+  /(\[[^\]]+\]\([^)]+\)|`[^`]+`|\*\*[^*]+\*\*|\*[^*]+\*)/g
+
+function renderInline(text) {
+  const parts = text.split(INLINE_TOKEN_RE)
+  return parts.map((part, index) => {
+    if (!part) return null
+
+    if (part.startsWith('`') && part.endsWith('`')) {
+      return <code key={index}>{part.slice(1, -1)}</code>
+    }
+
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return <strong key={index}>{part.slice(2, -2)}</strong>
+    }
+
+    if (part.startsWith('*') && part.endsWith('*')) {
+      return <em key={index}>{part.slice(1, -1)}</em>
+    }
+
+    const linkMatch = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+    if (linkMatch) {
+      const [, label, href] = linkMatch
+      return (
+        <a key={index} href={href} target="_blank" rel="noreferrer">
+          {label}
+        </a>
+      )
+    }
+
+    return part
+  })
+}
+
 export default function PostPage() {
   const { slug } = useParams()
   const post = getPostBySlug(slug)
@@ -28,7 +62,9 @@ export default function PostPage() {
       <article className="prose">
         {post.content.map((block, index) => {
           if (block.type === 'heading') {
-            return <h2 key={index}>{block.text}</h2>
+            if (block.level === 1) return <h2 key={index}>{renderInline(block.text)}</h2>
+            if (block.level === 3) return <h3 key={index}>{renderInline(block.text)}</h3>
+            return <h2 key={index}>{renderInline(block.text)}</h2>
           }
           if (block.type === 'code') {
             return (
@@ -37,7 +73,23 @@ export default function PostPage() {
               </pre>
             )
           }
-          return <p key={index}>{block.text}</p>
+          if (block.type === 'blockquote') {
+            return <blockquote key={index}>{renderInline(block.text)}</blockquote>
+          }
+          if (block.type === 'list') {
+            const ListTag = block.ordered ? 'ol' : 'ul'
+            return (
+              <ListTag key={index}>
+                {block.items.map((item, itemIndex) => (
+                  <li key={itemIndex}>{renderInline(item)}</li>
+                ))}
+              </ListTag>
+            )
+          }
+          if (block.type === 'hr') {
+            return <hr key={index} />
+          }
+          return <p key={index}>{renderInline(block.text)}</p>
         })}
       </article>
     </main>

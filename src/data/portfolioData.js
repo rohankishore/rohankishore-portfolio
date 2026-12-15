@@ -2,7 +2,7 @@ export const profile = {
   brand: 'rohankishore',
   name: 'Rohan Kishore',
   tagline: 'Building Python desktop apps, engineering tools, and sharp web UI.',
-  role: 'EL Student at CET · Developer',
+  role: 'EL Student at CET · GDGC Campus Lead',
   location: 'Trivandrum, Kerala',
   emailHandle: 'rohankishore7461',
   githubUrl: 'https://github.com/rohankishore',
@@ -12,16 +12,16 @@ export const profile = {
   availability: 'Looking out for internships & cool projects',
   bio: [
     "I'm a 19-year-old developer and Electrical & Computer Engineering student at CET, building Python desktop applications, practical engineering tools, and sharp web experiences that people actually enjoy using.",
-    'Currently building Koodaram and Aura Text — focused on turning rough ideas into fast, maintainable software with clean interfaces.',
+    'Currently Campus Lead at GDGC CET, Project Lead at FOSSCET, and building Koodaram & Aura Text — 56 public repos and 1,190+ stars on GitHub.',
   ],
 }
 
 export const techStack = [
   'Python / C++ / MySQL / HTML5 / CSS3',
-  'PyQt6 / Tkinter / NumPy / Matplotlib',
+  'PyQt6 / PySide6 / NumPy / Matplotlib',
   'JavaScript / React / Vite / UI Systems',
   'Git / GitHub / PyCharm / VS Code',
-  'Figma / Canva / Windows / ChatGPT',
+  'Figma / Canva / Windows / Linux',
 ]
 
 export const interestStack = [
@@ -35,135 +35,153 @@ export const projects = [
   {
     id: '001',
     year: '2026',
-    meta: 'Featured Project',
+    meta: 'Featured Project · 355★',
     title: 'Aura Text',
     monogram: 'A',
+    liveUrl: 'https://aura-text.netlify.app/docs',
     repoUrl: 'https://github.com/rohankishore/Aura-Text',
     description:
-      'A modern IDE and text editor built with PyQt6 and QScintilla, designed for extensibility, polished workflows, and a serious desktop experience.',
+      'A versatile and powerful text editor powered by QScintilla, built with Python and PyQt6 with all the tools developers need.',
     tags: ['Python', 'PyQt6', 'QScintilla'],
   },
   {
     id: '002',
-    year: '2026',
-    meta: 'Featured Project',
-    title: 'Schemix',
-    monogram: 'S',
-    repoUrl: 'https://github.com/rohankishore/Schemix',
-    description:
-      'An all-in-one engineering workspace for students and builders, combining scientific utilities, note-taking, and circuit-analysis-friendly workflows.',
-    tags: ['Python', 'PyQt6', 'NumPy', 'Matplotlib'],
-  },
-  {
-    id: '003',
-    year: '2026',
-    meta: 'Currently Building',
-    title: 'Koodaram',
-    monogram: 'K',
-    liveUrl: 'https://koodaram.vercel.app',
-    repoUrl: 'https://koodaram.vercel.app',
-    description:
-      'A community platform focused on connection, discovery, and smooth user interaction, with a product-first approach to frontend clarity.',
-    tags: ['Web App', 'Community Platform', 'Frontend'],
-  },
-  {
-    id: '004',
-    year: '2026',
-    meta: 'Currently Building',
-    title: 'NoMoreBS',
-    monogram: 'N',
-    repoUrl: 'https://github.com/rohankishore/NoMoreBS',
-    description:
-      'A blunt, irreverent to-do app built around fast capture, direct feedback, and a personality that refuses to feel generic.',
-    tags: ['Product Design', 'Task App', 'Web'],
-  },
-  {
-    id: '005',
-    year: '2025',
-    meta: 'Featured Project',
+    year: '2024',
+    meta: 'Featured Project · 211★',
     title: 'Youtility',
     monogram: 'Y',
     repoUrl: 'https://github.com/rohankishore/Youtility',
     description:
-      'A sleek YouTube downloader handling playlists, audio, subtitles, and batch workflows with a clean fluent-style desktop interface.',
-    tags: ['Python', 'PyQt6', 'yt-dlp'],
+      'YouTube downloader tools built with PyQt6 and PyTube handling playlists, audio, and batch workflows in a clean desktop interface.',
+    tags: ['Python', 'PyQt6', 'PyTube'],
+  },
+  {
+    id: '003',
+    year: '2026',
+    meta: 'Featured Project · 146★',
+    title: 'ZenNotes',
+    monogram: 'Z',
+    repoUrl: 'https://github.com/rohankishore/ZenNotes',
+    description:
+      'Windows Notepad replacement with built-in translation, text-to-speech, and a fast, distraction-free desktop workflow.',
+    tags: ['Python', 'PyQt6', 'TTS'],
+  },
+  {
+    id: '004',
+    year: '2026',
+    meta: 'Currently Building · 6★',
+    title: 'Koodaram',
+    monogram: 'K',
+    liveUrl: 'https://koodaram.vercel.app/',
+    repoUrl: 'https://github.com/rohankishore/Koodaram',
+    description:
+      'A web app helping students joining college in Kerala easily discover nearby hostels and connect directly with hostel owners — no login, no middlemen.',
+    tags: ['JavaScript', 'Web App', 'Community'],
+  },
+  {
+    id: '005',
+    year: '2026',
+    meta: 'Featured Project · 17★',
+    title: 'Schemix',
+    monogram: 'S',
+    repoUrl: 'https://github.com/rohankishore/Schemix',
+    description:
+      'Cross-platform note-taking software for engineers and scientific users, combining utilities and structured technical workspaces.',
+    tags: ['Python', 'PyQt6', 'NumPy'],
   },
   {
     id: '006',
-    year: '2025',
-    meta: 'Featured Project',
+    year: '2024',
+    meta: 'Featured Project · 53★',
     title: 'AnimeSnap',
     monogram: 'AS',
     repoUrl: 'https://github.com/rohankishore/AnimeSnap',
     description:
-      'A screenshot-based anime lookup tool that identifies episode-level details using the trace.moe API inside a compact desktop workflow.',
+      'Unlock anime details from a single scene screenshot — including episode, timestamps, and metadata in a compact desktop app.',
     tags: ['Python', 'PyQt6', 'API'],
   },
 ]
 
 export const experiences = [
   {
-    period: 'Current Position',
+    period: 'Present',
+    company: 'GDGC CET',
+    role: 'Campus Lead',
+    highlights: [
+      'Leading Google Developer Groups on Campus at CET, driving technical workshops, community programs, and student builder initiatives.',
+      'Previously served as Tech Subpanel Member (Sep 2025 – Apr 2026), contributing to technical execution and event experiences.',
+    ],
+  },
+  {
+    period: 'Jul 2026 – Present',
+    company: 'Glitch CET',
+    role: 'Junior Lead',
+    highlights: [
+      'Co-leading club initiatives and game development projects at Glitch CET.',
+      'Previously Technical Member (Oct 2025 – Jul 2026), focusing on game development and prototyping.',
+    ],
+  },
+  {
+    period: 'Mar 2026 – Present',
+    company: 'FOSSCET',
+    role: 'Project Lead',
+    highlights: [
+      'Leading open-source student projects, coordinating contributors, and managing project delivery.',
+      'Previously Member (Feb 2026 – Apr 2026), contributing to open-source development and community platforms.',
+    ],
+  },
+  {
+    period: 'May 2026 – Present',
+    company: 'AstroCET',
+    role: 'Web Developer',
+    highlights: [
+      'Building and maintaining web experiences and digital presence for AstroCET.',
+    ],
+  },
+  {
+    period: 'Mar 2026 – Present',
+    company: 'SCORE@CET',
+    role: 'Web Team Member',
+    highlights: [
+      'Contributing to web development and web design for SCORE@CET initiatives.',
+    ],
+  },
+  {
+    period: 'Dec 2025 – Present',
+    company: 'TinkerHub CET',
+    role: 'Subpanel Member',
+    highlights: [
+      'Supporting web development, web design, and community-driven technical programs in Trivandrum.',
+    ],
+  },
+  {
+    period: 'Apr 2026 – Sep 2026',
+    company: 'EL Association CET',
+    role: 'Head of Web Development',
+    highlights: [
+      'Built websites for the EL Department, Tesla 2026, FIFA WC Prediction, and more using JavaScript and modern web tooling.',
+    ],
+  },
+  {
+    period: 'Oct 2025 – Aug 2026',
     company: 'IET On Campus CET',
     role: 'Technical Coordinator',
     highlights: [
-      'Coordinate technical initiatives and help turn student-led ideas into usable products, demos, and internal tooling.',
-      'Support planning and execution for tech-focused activities, with an emphasis on implementation quality and practical delivery.',
-      'Work across teams to keep engineering tasks organized, realistic, and actually shippable.',
-    ],
-  },
-  {
-    period: 'Current Position',
-    company: 'Tinkerhub CET',
-    role: 'Subpanel Member',
-    highlights: [
-      'Contribute to community-driven technical initiatives and collaborate on programs that help students build and ship faster.',
-      'Participate in planning, execution, and technical support for hands-on events and learning tracks.',
-      'Help strengthen the builder culture around open collaboration, experimentation, and peer learning.',
-    ],
-  },
-  {
-    period: 'Current Position',
-    company: 'Glitch CET',
-    role: 'Technical Member',
-    highlights: [
-      'Work on technical execution for club activities, prototypes, and internal digital experiences.',
-      'Support project development with a focus on frontend polish, usability, and rapid iteration.',
-      'Collaborate with other members on practical builds that balance creativity with maintainable engineering.',
-    ],
-  },
-  {
-    period: 'Current Position',
-    company: 'FOSSCET',
-    role: 'Member',
-    highlights: [
-      'Contribute to open-source-oriented student initiatives and community-led technical efforts.',
-      'Participate in collaborative projects and discussions around practical software building and shared learning.',
-      'Support a builder culture centered on openness, experimentation, and community contribution.',
-    ],
-  },
-  {
-    period: 'Current Position',
-    company: 'GDGC CET',
-    role: 'Tech Subpanel Member',
-    highlights: [
-      'Contribute to the technical side of community programs, workshops, and collaborative student projects.',
-      'Help shape implementation details for event experiences and builder-facing initiatives.',
-      'Bring a product-minded approach to student tech communities with consistent attention to execution quality.',
+      'Coordinated technical initiatives, student-led builds, and event execution across Thiruvananthapuram.',
     ],
   },
 ]
 
 export const recognition = [
   {
-    title: 'Technical Coordinator',
-    org: 'IET On Campus CET',
-    note: 'Student-led technical programs, tooling, and delivery.',
+    title: 'Campus Lead',
+    org: 'GDGC CET',
+    note: 'Leading Google Developer Groups on Campus at CET.',
   },
   {
     title: 'Open Source',
     org: 'GitHub · @rohankishore',
-    note: 'Desktop tools, editors, and utilities shipped in public.',
+    note: '56 public repos, 1,194+ stars, and 180+ followers.',
     href: 'https://github.com/rohankishore',
   },
   {
