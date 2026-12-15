@@ -14,7 +14,7 @@ export const profile = {
   resumeUrl: '/resume.pdf',
   availability: 'Looking out for internships & cool projects',
   bio: [
-    "I'm a 19-year-old developer and Electrical & Computer Engineering student at CET, building Python desktop applications, practical engineering tools, and sharp web experiences that people actually enjoy using.",
+    "I'm a 20-year-old developer and Electrical & Computer Engineering student at CET, building Python desktop applications, practical engineering tools, and sharp web experiences that people actually enjoy using.",
     'Currently Campus Lead at GDGC CET, Project Lead at FOSSCET, and building Koodaram & Aura Text — 56 public repos and 1,190+ stars on GitHub.',
   ],
 }
