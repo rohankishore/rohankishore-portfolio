@@ -204,17 +204,17 @@ export const recognition = [
 export const designs = [
   {
     id: 'design-01',
-    title: 'UI System & Dashboard Concept',
-    category: 'Product UI · Figma',
+    title: 'Abstract Rajasthani themed illustration',
+    category: 'Illustration',
     image: design01,
-    alt: 'UI system and dashboard concept design placeholder',
+    alt: 'Abstract Rajasthani themed illustration',
   },
   {
     id: 'design-02',
-    title: 'Monochrome Web Layout Exploration',
-    category: 'Web Design · Layout',
+    title: 'Vibrant Monochrome Color focus design',
+    category: 'Illustration',
     image: design02,
-    alt: 'Monochrome web layout exploration design placeholder',
+    alt: 'Vibrant Monochrome Color focus design',
   },
 ]
 

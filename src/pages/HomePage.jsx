@@ -18,6 +18,7 @@ import {
 export default function HomePage() {
   const latestPosts = getLatestPosts(2)
   const [showAllExperiences, setShowAllExperiences] = useState(false)
+  const [hoveredDesign, setHoveredDesign] = useState(null)
   const visibleExperiences = showAllExperiences ? experiences : experiences.slice(0, 3)
 
   return (
@@ -138,7 +139,14 @@ export default function HomePage() {
         <ul className="design-grid">
           {designs.map((item) => (
             <li key={item.id}>
-              <figure className="design-card">
+              <figure
+                className="design-card"
+                tabIndex={0}
+                onMouseEnter={() => setHoveredDesign(item)}
+                onMouseLeave={() => setHoveredDesign(null)}
+                onFocus={() => setHoveredDesign(item)}
+                onBlur={() => setHoveredDesign(null)}
+              >
                 <img src={item.image} alt={item.alt} loading="lazy" />
                 <figcaption>
                   <p className="kicker">{item.category}</p>
@@ -149,6 +157,21 @@ export default function HomePage() {
           ))}
         </ul>
       </section>
+
+      <div
+        className={`design-popup ${hoveredDesign ? 'is-visible' : ''}`}
+        aria-hidden={!hoveredDesign}
+      >
+        {hoveredDesign ? (
+          <div className="design-popup__frame">
+            <img src={hoveredDesign.image} alt={hoveredDesign.alt} />
+            <div className="design-popup__meta">
+              <span className="kicker">{hoveredDesign.category}</span>
+              <strong>{hoveredDesign.title}</strong>
+            </div>
+          </div>
+        ) : null}
+      </div>
 
       <section className="block" id="writing">
         <header className="block__head">
