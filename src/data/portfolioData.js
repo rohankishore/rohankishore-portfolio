@@ -1,3 +1,6 @@
+import design01 from '../assets/designs/design-01.svg'
+import design02 from '../assets/designs/design-02.svg'
+
 export const profile = {
   brand: 'rohankishore',
   name: 'Rohan Kishore',
@@ -198,9 +201,33 @@ export const recognition = [
   },
 ]
 
+export const designs = [
+  {
+    id: 'design-01',
+    title: 'UI System & Dashboard Concept',
+    category: 'Product UI · Figma',
+    image: design01,
+    alt: 'UI system and dashboard concept design placeholder',
+  },
+  {
+    id: 'design-02',
+    title: 'Monochrome Web Layout Exploration',
+    category: 'Web Design · Layout',
+    image: design02,
+    alt: 'Monochrome web layout exploration design placeholder',
+  },
+]
+
+export const designLinks = [
+  { label: 'Figma', href: 'https://www.figma.com/' },
+  { label: 'Dribbble', href: 'https://dribbble.com/' },
+  { label: 'Behance', href: 'https://www.behance.net/' },
+]
+
 export const navItems = [
   { id: 'overview', label: 'Overview', to: '/' },
   { id: 'projects', label: 'Projects', to: '/#projects' },
+  { id: 'designs', label: 'Designs', to: '/#designs' },
   { id: 'writing', label: 'Writing', to: '/#writing' },
   { id: 'experience', label: 'Experience', to: '/#experience' },
   { id: 'stack', label: 'Stack', to: '/#stack' },

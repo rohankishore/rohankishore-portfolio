@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#0a0a0a"/>
+  <rect x="24" y="24" width="752" height="452" stroke="#2a2a2a" stroke-width="1"/>
+  <rect x="64" y="64" width="200" height="372" stroke="#2a2a2a" stroke-width="1" fill="#0f0f0f"/>
+  <rect x="88" y="92" width="120" height="12" fill="#cfcfcf"/>
+  <rect x="88" y="128" width="152" height="8" fill="#2a2a2a"/>
+  <rect x="88" y="148" width="132" height="8" fill="#2a2a2a"/>
+  <rect x="88" y="168" width="144" height="8" fill="#2a2a2a"/>
+  <rect x="88" y="188" width="110" height="8" fill="#2a2a2a"/>
+  <rect x="288" y="64" width="448" height="220" stroke="#2a2a2a" stroke-width="1" fill="#0f0f0f"/>
+  <rect x="316" y="96" width="260" height="20" fill="#f4f4f4"/>
+  <rect x="316" y="132" width="380" height="10" fill="#5c5c5c"/>
+  <rect x="316" y="152" width="340" height="10" fill="#3a3a3a"/>
+  <rect x="316" y="196" width="112" height="32" fill="#1c1c1c" stroke="#5c5c5c" stroke-width="1"/>
+  <rect x="288" y="308" width="212" height="128" stroke="#2a2a2a" stroke-width="1" fill="#0f0f0f"/>
+  <rect x="524" y="308" width="212" height="128" stroke="#2a2a2a" stroke-width="1" fill="#0f0f0f"/>
+  <rect x="312" y="336" width="100" height="12" fill="#8a8a8a"/>
+  <rect x="312" y="362" width="160" height="8" fill="#2a2a2a"/>
+  <rect x="548" y="336" width="100" height="12" fill="#8a8a8a"/>
+  <rect x="548" y="362" width="160" height="8" fill="#2a2a2a"/>
+  <text x="64" y="462" fill="#5c5c5c" font-family="monospace" font-size="12">DESIGN PLACEHOLDER 02 // BRAND &amp; LAYOUT</text>
+</svg>

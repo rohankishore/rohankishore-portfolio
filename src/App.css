@@ -315,10 +315,14 @@
 }
 
 .text-btn {
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: var(--muted);
   text-decoration: none;
   font-family: var(--mono);
   font-size: 0.75rem;
+  cursor: pointer;
 }
 
 .text-btn:hover {
@@ -440,6 +444,43 @@
 
 .writing-row h3 {
   margin: 0.28rem 0 0.4rem;
+}
+
+.design-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.design-card {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+}
+
+.design-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-bottom: 1px solid var(--line);
+}
+
+.design-card figcaption {
+  padding: 0.85rem 1rem;
+}
+
+.design-card h3 {
+  margin-top: 0.25rem;
+  color: var(--text-strong);
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .experience-row {
@@ -696,6 +737,7 @@
 
   .project-row,
   .experience-row,
+  .design-grid,
   .stack-grid,
   .facts {
     grid-template-columns: 1fr;

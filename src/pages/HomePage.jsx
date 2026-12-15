@@ -1,9 +1,12 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import ContributionGraph from '../components/ContributionGraph'
 import DitherImage from '../components/DitherImage'
 import LocalTime from '../components/LocalTime'
 import { getLatestPosts, formatPostDate } from '../data/blogPosts'
 import {
+  designLinks,
+  designs,
   experiences,
   interestStack,
   profile,
@@ -14,6 +17,8 @@ import {
 
 export default function HomePage() {
   const latestPosts = getLatestPosts(2)
+  const [showAllExperiences, setShowAllExperiences] = useState(false)
+  const visibleExperiences = showAllExperiences ? experiences : experiences.slice(0, 3)
 
   return (
     <main className="page">
@@ -113,6 +118,38 @@ export default function HomePage() {
         </ul>
       </section>
 
+      <section className="block" id="designs">
+        <header className="block__head">
+          <h2>Designs</h2>
+          <div className="design-links">
+            {designLinks.map((link) => (
+              <a
+                key={link.label}
+                className="text-btn"
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {link.label} ↗
+              </a>
+            ))}
+          </div>
+        </header>
+        <ul className="design-grid">
+          {designs.map((item) => (
+            <li key={item.id}>
+              <figure className="design-card">
+                <img src={item.image} alt={item.alt} loading="lazy" />
+                <figcaption>
+                  <p className="kicker">{item.category}</p>
+                  <h3>{item.title}</h3>
+                </figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section className="block" id="writing">
         <header className="block__head">
           <h2>Writing</h2>
@@ -141,9 +178,18 @@ export default function HomePage() {
       <section className="block" id="experience">
         <header className="block__head">
           <h2>Experience</h2>
+          {experiences.length > 3 ? (
+            <button
+              type="button"
+              className="text-btn"
+              onClick={() => setShowAllExperiences((value) => !value)}
+            >
+              {showAllExperiences ? 'Show less' : `Show all (${experiences.length})`}
+            </button>
+          ) : null}
         </header>
         <ul className="experience-list">
-          {experiences.map((experience) => (
+          {visibleExperiences.map((experience) => (
             <li key={`${experience.company}-${experience.role}`}>
               <article className="experience-row">
                 <div>
