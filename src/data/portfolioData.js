@@ -219,9 +219,8 @@ export const designs = [
 ]
 
 export const designLinks = [
-  { label: 'Figma', href: 'https://www.figma.com/' },
-  { label: 'Dribbble', href: 'https://dribbble.com/' },
-  { label: 'Behance', href: 'https://www.behance.net/' },
+  { label: 'Figma', href: 'https://www.figma.com/@rohankishore' },
+  { label: 'Behance', href: 'https://www.behance.net/rohankishore6' },
 ]
 
 export const navItems = [
